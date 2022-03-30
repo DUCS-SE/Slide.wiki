@@ -63,4 +63,11 @@ The System Inception Model provides a high-level view of the Slide System. The m
 | Mongo | Tutorial |
 
 
+###**Business Goal**
+
+| **ID** | **Goal** | **Description** |
+| **BG-1** | Showcase art through software and allow people to express their creativity |  |
+| **BG-2** | Challenging Puzzles to help improve critical thinking |  |
+| **BG-3** | Engaging and Informative learning experience in Application Development |  |
+
 

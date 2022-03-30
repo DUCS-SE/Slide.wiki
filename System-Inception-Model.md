@@ -85,3 +85,8 @@ The System Inception Model provides a high-level view of the Slide System. The m
 | **TR-8**  |Will never finish the project.|            |
 | **TR-9**  |Due to user input, sensitive material and information can be submitted.|            |
 | **TR-10** |Copyright videos and images can be uploaded illegally.|            |
+
+
+###Goal-Risk Analysis
+| Business Goal | Business Risk | Technical Risk |
+|-----|------|-----|

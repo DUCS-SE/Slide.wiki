@@ -6,7 +6,7 @@ This wiki serves as documentation of the design process of our project.
 
 ### Table of Contents
 * System Inception
-* * Updated System Inception
+* * [Updated System Inception](https://github.com/DUCS-SE/Slide/wiki/System-Inception-Model)
 * Sprint 1
 * * Sprint 1 Inception
 * * Sprint 1 Elaboration

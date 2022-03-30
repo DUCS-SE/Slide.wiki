@@ -88,5 +88,3 @@ The System Inception Model provides a high-level view of the Slide System. The m
 
 
 ###Goal-Risk Analysis
-| Business Goal | Business Risk | Technical Risk |
-|-----|------|-----|

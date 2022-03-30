@@ -46,7 +46,7 @@ The System Inception Model provides a high-level view of the Slide System. The m
 
 | **Technology** | **Experience Rating** |
 | ----------- | -----------: |
-| **Phone Technologies **|
+| **Phone Technologies** |
 | iOS | None |
 | Android | None |
 | **AI Technology** |

@@ -87,6 +87,12 @@ The System Inception Model provides a high-level view of the Slide System. The m
 | **TR-10** |Copyright videos and images can be uploaded illegally.|            |
 
 ### Business Risk
+|**ID**|**Risk**|**Description**|
+|-----|-----|-----|
+|BR-1|Criteria not met|Because this project will never be finished, the user story criteria will never be fully completed.|
+|BR-2|Copyright issues for art|Because user input is allowed for adding videos, there is a chance that videos owned by a group or company can be added.|
+|BR-3|Failure to work on mobile			|There is no guarantee we can put the product on any mobile devices, nor can we be certain it will ever run  on mobile devices.|
+|BR-4|Funding, time and experience limitations	|As a bunch of colleges students, the lack of experience dealing with businesses, lack of financial backing and the fact that we are all limited on time mean that the |product will massively suffer.|
 
 ### Goal-Risk Analysis
 ![Goal-Risk Analysis 1](https://cdn.discordapp.com/attachments/946130542846410755/958800688886988840/unknown.png)

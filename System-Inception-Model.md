@@ -75,13 +75,13 @@ The System Inception Model provides a high-level view of the Slide System. The m
 ### Tech Risks
 | ID    | Descriptions | Risk Level |
 |-------|--------------|------------|
-| TR-1  |No Experience in developing mobile apps or games.|            |
-| TR-2  |Limited experience with tools like markdown, Git, Android and Apple appliances etc.|            |
-| TR-3  |Limited experience in testing and security.|            |
-| TR-4  |Denial of Service attacks due to lack of database knowledge.|            |
-| TR-5  |Buffer overflow chance due to video input allowance.|            |
-| TR-6  |Allowing user added inputs allow cross-site scripting, trojan, worm and Virus attacks.|            |
-| TR-7  |Limited time to give to the project.|            |
-| TR-8  |Will never finish the project.|            |
-| TR-9  |Due to user input, sensitive material and information can be submitted.|            |
-| TR-10 |Copyright videos and images can be uploaded illegally.|            |
+| **TR-1**  |No Experience in developing mobile apps or games.|            |
+| **TR-2**  |Limited experience with tools like markdown, Git, Android and Apple appliances etc.|            |
+| **TR-3**  |Limited experience in testing and security.|            |
+| **TR-4**  |Denial of Service attacks due to lack of database knowledge.|            |
+| **TR-5**  |Buffer overflow chance due to video input allowance.|            |
+| **TR-6**  |Allowing user added inputs allow cross-site scripting, trojan, worm and Virus attacks.|            |
+| **TR-7**  |Limited time to give to the project.|            |
+| **TR-8**  |Will never finish the project.|            |
+| **TR-9**  |Due to user input, sensitive material and information can be submitted.|            |
+| **TR-10** |Copyright videos and images can be uploaded illegally.|            |

@@ -44,8 +44,23 @@ The System Inception Model provides a high-level view of the Slide System. The m
 
 ### Technology Plan
 
-| Technology | Experience Rating |
+| **Technology** | **Experience Rating** |
 | ----------- | -----------: |
-| Phone Technologies |
+| **Phone Technologies **|
 | iOS | None |
 | Android | None |
+| **AI Technology** |
+| JavaScript | Moderate |
+| Node | Small Scale |
+| Canvas-sketch Library | Small Scale |
+|**App and Web Development**|
+| Java | Small Scale |
+| HTML 5 | Tutorial |
+| JavaScript | Moderate |
+| CSS | Moderate |
+| Node | Tutorial |
+| SQL | None |
+| Mongo | Tutorial |
+
+
+

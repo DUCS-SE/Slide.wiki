@@ -89,3 +89,4 @@ The System Inception Model provides a high-level view of the Slide System. The m
 
 ### Goal-Risk Analysis
 ![Goal-Risk Analysis 1](https://cdn.discordapp.com/attachments/946130542846410755/958800688886988840/unknown.png)
+![Goal-Risk Analysis 2](https://cdn.discordapp.com/attachments/946130542846410755/958801273723949097/unknown.png)

@@ -75,16 +75,16 @@ The System Inception Model provides a high-level view of the Slide System. The m
 ### Tech Risks
 | ID    | Descriptions | Risk Level |
 |-------|--------------|------------|
-| **TR-1**  |No Experience in developing mobile apps or games.|            |
-| **TR-2**  |Limited experience with tools like markdown, Git, Android and Apple appliances etc.|            |
-| **TR-3**  |Limited experience in testing and security.|            |
-| **TR-4**  |Denial of Service attacks due to lack of database knowledge.|            |
-| **TR-5**  |Buffer overflow chance due to video input allowance.|            |
-| **TR-6**  |Allowing user added inputs allow cross-site scripting, trojan, worm and Virus attacks.|            |
-| **TR-7**  |Limited time to give to the project.|            |
-| **TR-8**  |Will never finish the project.|            |
-| **TR-9**  |Due to user input, sensitive material and information can be submitted.|            |
-| **TR-10** |Copyright videos and images can be uploaded illegally.|            |
+| **TR-1**  |No Experience in developing mobile apps or games.|       VH     |
+| **TR-2**  |Limited experience with tools like markdown, Git, Android and Apple appliances etc.|     H       |
+| **TR-3**  |Limited experience in testing and security.|     VH       |
+| **TR-4**  |Denial of Service attacks due to lack of database knowledge.|     VH       |
+| **TR-5**  |Buffer overflow chance due to video input allowance.|     VH       |
+| **TR-6**  |Allowing user added inputs allow cross-site scripting, trojan, worm and Virus attacks.|      VH      |
+| **TR-7**  |Limited time to give to the project.|      VH      |
+| **TR-8**  |Will never finish the project.|      VH      |
+| **TR-9**  |Due to user input, sensitive material and information can be submitted.|      VH      |
+| **TR-10** |Copyright videos and images can be uploaded illegally.|      VH      |
 
 ### Business Risk
 |**ID**|**Risk**|**Description**|
@@ -97,3 +97,20 @@ The System Inception Model provides a high-level view of the Slide System. The m
 ### Goal-Risk Analysis
 ![Goal-Risk Analysis 1](https://cdn.discordapp.com/attachments/946130542846410755/958800688886988840/unknown.png)
 ![Goal-Risk Analysis 2](https://cdn.discordapp.com/attachments/946130542846410755/958801273723949097/unknown.png)
+
+
+
+
+### Effort Estimate
+! [Effort Estimate Pic](https://cdn.discordapp.com/attachments/946130542846410755/960590488325476412/unknown.png)
+Assumptions
+-Productivity (PROD)
+  -PROD estimate (7)
+  -Justification: Computer Science Students with little experience
+-No code reuse anticipated so Adjusted Effort = Nominal Effort (NOP) = 71 Object Points
+-Effort Estimate in Person Months (PM)
+  -Effort (PM) = 71/7 = 10.14 Person Months
+-Effort in Calendar Schedule
+  -6hours/week for each group member
+  -96 hours (24*4) per month on the project
+  -16.9 months: (160hours/PM *10.14PM)/96 hours/ month

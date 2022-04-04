@@ -102,7 +102,9 @@ The System Inception Model provides a high-level view of the Slide System. The m
 
 
 ### Effort Estimate
-! [Effort Estimate Pic](https://cdn.discordapp.com/attachments/946130542846410755/960590488325476412/unknown.png)
+
+![Effort Estimate Pic](https://cdn.discordapp.com/attachments/946130542846410755/960590488325476412/unknown.png)
+
 Assumptions
 -Productivity (PROD)
   -PROD estimate (7)

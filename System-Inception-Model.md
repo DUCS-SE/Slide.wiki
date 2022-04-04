@@ -116,3 +116,5 @@ Assumptions
   * 6hours/week for each group member
   * 96 hours (24*4) per month on the project
   * 16.9 months: (160hours/PM *10.14PM)/96 hours/ month
+
+### Architecture 

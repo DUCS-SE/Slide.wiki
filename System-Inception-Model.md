@@ -118,3 +118,4 @@ Assumptions
   * 16.9 months: (160hours/PM *10.14PM)/96 hours/ month
 
 ### Architecture 
+![Architecture](https://cdn.discordapp.com/attachments/946130542846410755/960594544603312271/unknown.png)

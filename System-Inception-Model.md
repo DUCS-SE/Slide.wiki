@@ -108,12 +108,21 @@ The System Inception Model provides a high-level view of the Slide System. The m
 -Assumptions
 
 -Productivity (PROD)
+
   -PROD estimate (7)
+
   -Justification: Computer Science Students with little experience
+
 -No code reuse anticipated so Adjusted Effort = Nominal Effort (NOP) = 71 Object Points
+
 -Effort Estimate in Person Months (PM)
+
   -Effort (PM) = 71/7 = 10.14 Person Months
+
 -Effort in Calendar Schedule
+
   -6hours/week for each group member
+
   -96 hours (24*4) per month on the project
+
   -16.9 months: (160hours/PM *10.14PM)/96 hours/ month

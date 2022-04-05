@@ -66,9 +66,9 @@ The System Inception Model provides a high-level view of the Slide System. The m
 
 | **ID** | **Goal** | **Description** |
 |-------|-------|-------|
-| **BG-1** | Showcase art through software and allow people to express their creativity |  |
-| **BG-2** | Challenging Puzzles to help improve critical thinking |  |
-| **BG-3** | Engaging and Informative learning experience in Application Development |  |
+| **BG-1** | Showcase art through software and allow people to express their creativity | Our goals for the future include giving the players an outlet to showcase their impressive artwork and show the world the true extent of human and computer artwork. |
+| **BG-2** | Challenging Puzzles to help improve critical thinking | We strive to increase the critical thinking ability of all our users to give them the opportunity to challenge and strengthen their own minds. |
+| **BG-3** | Engaging and Informative learning experience in Application Development | We desire to use this as an opportunity to grow our own minds in the mobile game fields to create more impressive and professional games for our users in the future. |
 
 
 

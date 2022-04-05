@@ -90,6 +90,15 @@ The System Inception Model provides a high-level view of the Slide System. The m
 | ID | Descriptions | Mitigation Plan |
 |-----|-----|-----|
 | **TR-1** | No Experience in developing mobile apps or games. | Before starting project, read up on making mobile games |
+| **TR-2**  |Limited experience with tools like markdown, Git, Android and Apple appliances etc.| Research into these topics will create better app |
+| **TR-3**  |Limited experience in testing and security.| Research into these topics will lessen risks |
+| **TR-4**  |Denial of Service attacks due to lack of database knowledge.| Research into these topics will lessen risk |
+| **TR-5**  |Buffer overflow chance due to video input allowance.| Only allow smaller videos or Gifs |
+| **TR-6**  |Allowing user added inputs allow cross-site scripting, trojan, worm and Virus attacks.| Limiting amount of user input limits risk |
+| **TR-7**  |Limited time to give to the project.| Use as much free time as possible for project |
+| **TR-8**  |Will never finish the project.| Get as much done as possible | 
+| **TR-9**  |Due to user input, sensitive material and information can be submitted.| Check submitted works manually for NSFW |
+| **TR-10** |Copyright videos and images can be uploaded illegally.| Check submitted works for copyright by reverse search |
 
 
 ### Business Risk

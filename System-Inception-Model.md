@@ -86,6 +86,12 @@ The System Inception Model provides a high-level view of the Slide System. The m
 | **TR-9**  |Due to user input, sensitive material and information can be submitted.|      VH      |
 | **TR-10** |Copyright videos and images can be uploaded illegally.|      VH      |
 
+### Tech Risk Mitigation Plan
+| ID | Descriptions | Mitigation Plan |
+|-----|-----|-----|
+| **TR-1** | No Experience in developing mobile apps or games. | Before starting project, read up on making mobile games |
+
+
 ### Business Risk
 |**ID**|**Risk**|**Description**|
 |-----|-----|-----|

@@ -11,7 +11,7 @@
 
 ### Abuse Case Risk
 | Abuse | Chance | Danger | Analysis |
-| —-- | —-- | —-- | —-- |
+| ----- | ----- | ----- | ----- |
 | Buffer Overflow | VH | M | H |
 | Denial of Service | H | M | M |
 | Injection Attacks | VH | VH | VH |

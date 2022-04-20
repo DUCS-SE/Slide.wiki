@@ -29,3 +29,9 @@
 | No Experience in developing mobile apps or games  | Before starting the project, read up on making mobile games |
 | Limited experience with tools like markdown, Git, Android and Apple appliances, etc. | Research into these topics will create a better app. |
 | Limited time to give to the project. | Use as much free time as possible for the project. |
+
+### Use Case Diagram
+![use case diagram](https://cdn.discordapp.com/attachments/946130542846410755/966411484844425317/unknown.png)
+
+### Sprint 1 Architecture
+![Architecture](https://cdn.discordapp.com/attachments/946130542846410755/966411165498507334/unknown.png)

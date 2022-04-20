@@ -21,7 +21,7 @@
 | Worm | VH | VH | VH |
 
 ### Abuse Case Diagram
-![Abuse Case Diagram](https://discordapp.com/channels/946130542846410752/946130542846410755/966408560261095484)
+![Abuse Case Diagram](https://cdn.discordapp.com/attachments/946130542846410755/966408560013635684/unknown.png)
 
 ### Tech Risks
 | Risk | Mitigation |

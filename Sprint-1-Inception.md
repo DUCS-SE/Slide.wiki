@@ -20,6 +20,8 @@
 | Virus | VH | VH | VH |
 | Worm | VH | VH | VH |
 
+### Abuse Case Diagram
+![Abuse Case Diagram](https://discordapp.com/channels/946130542846410752/946130542846410755/966408560261095484)
 
 ### Tech Risks
 | Risk | Mitigation |

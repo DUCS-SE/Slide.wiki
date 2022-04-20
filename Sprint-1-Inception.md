@@ -5,9 +5,21 @@
 | Denial of Service attacks | If malicious code is added during the Video upload aspect, a user can flood or overload the server with endless requests. |
 | Injection attacks | From the video upload portion, or create user, a user can inject malicious code that the software must follow. |
 | Cross-site scripting | Specific injection attacks that allow the user to access other user data such as user |
-| Trojan Attacks |  |
-| Virus Attacks |  |
-| Worm Attacks |  |
+| Trojan Attacks | Users can add malicious code that activates over a period of time through user video input |
+| Virus Attacks | Users can add viruses that destroy or get personal developer information through video input |
+| Worm Attacks | Users can add worms that get through all other user devices from the user video input |
+
+### Abuse Case Risk
+| Abuse | Chance | Danger | Analysis |
+| —-- | —-- | —-- | —-- |
+| Buffer Overflow | VH | M | H |
+| Denial of Service | H | M | M |
+| Injection Attacks | VH | VH | VH |
+| Cross-Site Scripting | VH | VL | VL |
+| Trojan | VH | H | VH |
+| Virus | VH | VH | VH |
+| Worm | VH | VH | VH |
+
 
 ### Tech Risks
 | Risk | Mitigation |

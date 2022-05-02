@@ -20,6 +20,7 @@
 ### See Puzzle
 
 ### Solve Puzzle
+![Solve Puzzle diagram](https://media.discordapp.net/attachments/946130542846410755/970515563623354418/unknown.png)
 
 ## Design
 

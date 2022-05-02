@@ -18,6 +18,7 @@
 
 
 ### See Puzzle
+![See Puzzle](https://cdn.discordapp.com/attachments/946130542846410755/970729619269517372/unknown.png)
 
 ### Solve Puzzle
 ![Solve Puzzle diagram](https://media.discordapp.net/attachments/946130542846410755/970515563623354418/unknown.png)

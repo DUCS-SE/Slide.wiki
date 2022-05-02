@@ -12,3 +12,19 @@
 | Actor | Description |
 | ----- | ----- |
 | Player | The person who is able to see the various video puzzles and solve them |
+
+### Map Construction Scenario
+
+
+## Design
+### Class Design
+
+
+### User Interface Design
+
+### Data Design
+The data required to be stored is simple user id and names, connected to the video puzzles that they may be on currently
+![Database image](https://media.discordapp.net/attachments/946130542846410755/970509802629386270/unknown.png)
+
+### Component and Deployment Design (Decomposition)
+

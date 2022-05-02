@@ -10,6 +10,6 @@ This wiki serves as documentation of the design process of our project.
 * Sprint 1
 * * [Sprint 1 Inception](https://github.com/DUCS-SE/Slide/wiki/Sprint-1-Inception)
 * * [Sprint 1 Elaboration](https://github.com/DUCS-SE/Slide/wiki/Sprint-1-Elaboration)
-* * Sprint 1 Construction
+* * {Sprint 1 Construction](https://github.com/DUCS-SE/Slide/wiki/Sprint-1-Construction)
 * Sprint 2
 * Sprint 3

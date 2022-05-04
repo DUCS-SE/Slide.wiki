@@ -18,7 +18,7 @@
 
 ## Design
 ### Class Design
-
+![Class Design](https://media.discordapp.net/attachments/946130542846410755/971436917696643072/Untitled_3.jpg?width=630&height=464)
 
 ### User Interface Design
 

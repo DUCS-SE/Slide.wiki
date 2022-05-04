@@ -27,4 +27,4 @@ The data required to be stored is simple user id and names, connected to the vid
 ![Database image](https://media.discordapp.net/attachments/946130542846410755/970509802629386270/unknown.png)
 
 ### Component and Deployment Design (Decomposition)
-
+![Component Design](https://cdn.discordapp.com/attachments/946130542846410755/971231023629221928/unknown.png)

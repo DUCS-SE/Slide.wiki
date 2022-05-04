@@ -21,6 +21,9 @@
 ![Class Design](https://media.discordapp.net/attachments/946130542846410755/971436917696643072/Untitled_3.jpg?width=630&height=464)
 
 ### User Interface Design
+![User Gif](https://user-images.githubusercontent.com/70163084/166735540-431e01ba-a18a-48b8-93b9-5b1623c73385.gif)
+
+
 
 ### Data Design
 The data required to be stored is simple user id and names, connected to the video puzzles that they may be on currently

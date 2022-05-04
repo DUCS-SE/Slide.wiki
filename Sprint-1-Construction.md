@@ -14,7 +14,7 @@
 | Player | The person who is able to see the various video puzzles and solve them |
 
 ### Map Construction Scenario
-
+![Map Construction](https://cdn.discordapp.com/attachments/946130542846410755/971241531912622080/Map_Construct.png)
 
 ## Design
 ### Class Design
